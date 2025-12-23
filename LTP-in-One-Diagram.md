@@ -6,83 +6,9 @@ This diagram explains LTP in a single view.
 It shows how LTP prevents entire classes of failures by design,
 without making decisions or executing actions.
 
----
 
-┌──────────────────────────────────────────────────────────┐
-│                    UNTRUSTED CONTEXT                      │
-│                                                          │
-│  Web Pages · External Text · Tools Output · Signals       │
-│                                                          │
-│  (Data, instructions, prompts, noise)                    │
-│                                                          │
-└───────────────┬──────────────────────────────────────────┘
-                │
-                │  ContextEvent (never executable)
-                ▼
-┌──────────────────────────────────────────────────────────┐
-│                  CONTEXT INGESTION LAYER                 │
-│                                                          │
-│  - Parses input                                          │
-│  - Classifies source                                     │
-│  - Assigns trust level                                   │
-│                                                          │
-│  Output: Semantic Signals (not actions)                  │
-│                                                          │
-└───────────────┬──────────────────────────────────────────┘
-                │
-                ▼
-┌──────────────────────────────────────────────────────────┐
-│              LTP CORE (FROZEN / CANONICAL)               │
-│                                                          │
-│  This layer NEVER:                                       │
-│  - decides                                               │
-│  - optimizes                                             │
-│  - executes                                              │
-│                                                          │
-│  This layer ONLY:                                        │
-│  - preserves orientation                                 │
-│  - checks continuity                                     │
-│  - validates admissibility                               │
-│                                                          │
-│  ------------------------------------------------------  │
-│                                                          │
-│  Inputs:                                                 │
-│  - Current Orientation Snapshot                          │
-│  - Proposed Semantic Change                              │
-│                                                          │
-│  Evaluation:                                             │
-│  - Is the transition coherent?                           │
-│  - Does it preserve trajectory identity?                 │
-│  - Does it violate constraints?                          │
-│                                                          │
-│  Output:                                                 │
-│  - ProposedTransition                                    │
-│  - BLOCKED | DEFERRED | ADMISSIBLE                        │
-│                                                          │
-└───────────────┬──────────────────────────────────────────┘
-                │
-                │  (No execution happens here)
-                ▼
-┌──────────────────────────────────────────────────────────┐
-│                DECISION & ACTION LAYERS                  │
-│               (OUTSIDE OF LTP BY DESIGN)                 │
-│                                                          │
-│  Possible components:                                    │
-│  - Agents                                                │
-│  - Models                                                │
-│  - Policies                                              │
-│  - Human approval                                        │
-│                                                          │
-│  Actions may occur ONLY if:                              │
-│  - Transition is admissible                              │
-│  - Authority exists                                      │
-│  - Context allows                                        │
-│                                                          │
-│  LTP does not know WHAT is done or WHY                   │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
+<img width="1024" height="1536" alt="1000019137" src="https://github.com/user-attachments/assets/c45fe4a2-15eb-4423-a60d-6ecfdfefed9e" />
 
----
 
 Key Properties (Why This Works)
 
