@@ -1,4 +1,5 @@
 # LTP Threat Model & Impossible Attack Classes (by Design)
+##This document is normative for LTP Core–conformant systems.
 
 This page defines a pragmatic threat model for LTP systems and clarifies which attack classes become **impossible by design** when LTP Core invariants are preserved.
 
