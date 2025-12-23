@@ -29,6 +29,7 @@ If you read only one page, read this:
 - **[LTP in One Diagram]**  
   A single visual model explaining orientation, continuity,
   and admissible transitions — without decisions or actions.
+ <img width="1024" height="1536" alt="529556349-c45fe4a2-15eb-4423-a60d-6ecfdfefed9e" src="https://github.com/user-attachments/assets/18dd5c9f-05a6-41da-b8f7-f98f7d68903d" />
 
 ---
 
