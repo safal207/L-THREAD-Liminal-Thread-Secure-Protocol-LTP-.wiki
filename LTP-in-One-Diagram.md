@@ -9,6 +9,8 @@ without making decisions or executing actions.
 
 <img width="1024" height="1536" alt="1000019137" src="https://github.com/user-attachments/assets/c45fe4a2-15eb-4423-a60d-6ecfdfefed9e" />
 
+*LTP evaluates admissibility and continuity only.
+All decisions and actions live outside the protocol.*
 
 Key Properties (Why This Works)
 
