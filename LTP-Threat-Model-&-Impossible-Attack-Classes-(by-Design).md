@@ -149,3 +149,5 @@ It makes entire classes of attacks structurally incapable of triggering executio
 
 That is the difference between patching a vulnerability
 and designing a boundary.
+
+#Any system claiming LTP Core conformance MUST NOT violate the execution boundary described above.
